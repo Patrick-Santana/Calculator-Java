@@ -7,7 +7,7 @@ import java.util.List;
 @Service
 public class CalculatorService {
     public  double add(List<Double> numbers) {
-        if (numbers.isEmpty() || numbers == null ) return 0.0;
+        if (numbers.isEmpty() ) return 0.0;
         return numbers.stream().
                 mapToDouble(Double::doubleValue)
                 .sum();
@@ -15,7 +15,7 @@ public class CalculatorService {
 
     public  double subtract( List<Double> numbers) {
 
-        if (numbers.isEmpty() || numbers == null ) return 0.0;
+        if (numbers.isEmpty()  ) return 0.0;
         double result = numbers.get(0);
         for (int i = 1; i < numbers.size(); i++) {
             result -= numbers.get(i);
